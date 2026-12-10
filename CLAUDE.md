@@ -205,3 +205,22 @@ decision, to be made deliberately.
 **Blur belongs to type, not to plates.** In the hero it is tied to speed
 because letterforms smear. A hard-edged white card blurred reads as the
 render failing.
+
+## Feedback log
+
+- **The approved homepage is `index_3.html`** (commit 99fa485). `index.html` and
+  `index_2.html` are older passes and are never shown or handed off.
+- **Woodridge, IL is the fifth location, "opening soon"** (2026-12-10, confirmed by
+  Alex). It replaced Newport Beach everywhere. No address, hours or own phone until
+  CMC supplies them; it uses 630-221-1800.
+- **Hero slide 1 is the Aston Martin Valhalla** (2026-12-10). AV1 + H.264, plus a
+  separate portrait cut reframed shot by shot (`-m` files). The ProRes master stays
+  out of git (`NEW VIDEO SLIDER/`). The film is **silent**: a "sound on the video"
+  ticket turned out to be for another site and was reverted (66aaaf1). Don't re-add it.
+- **Handoffs to the live-site devs** go in `handoff/` (pushed). Devs fetch files
+  from GitHub raw links. The zip for sending sits in `_handoff/` (ignored). Live is
+  WordPress/Elementor; its hero is `scripts/elementor-widgets/cmc-hero.js`.
+- **Don't rerun `tools-build-*.py`.** They no longer reproduce the committed pages,
+  and rerunning them overwrites unrelated content. Edit the HTML directly.
+- **GitHub Pages takes ~3 min after a push**, longer when videos change. "Still the
+  old version" right after a push means it hasn't deployed yet.
