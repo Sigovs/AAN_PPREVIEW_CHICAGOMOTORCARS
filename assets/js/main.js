@@ -332,10 +332,6 @@
   var counter = hero.querySelector('.counter');
   var num     = counter && counter.querySelector('.counter__n');
   var video   = hero.querySelector('.hero__video');
-  /* Two sound buttons, one per layout (the instrument row on desktop,
-     the CTA row on a phone). They are one control: one state, both
-     drawn from it. */
-  var sounds  = [].slice.call(hero.querySelectorAll('.hero__sound'));
   if (slides.length < 2) return;
 
   var title  = hero.querySelector('.hero__slide-title');
@@ -419,7 +415,6 @@
     if (num) num.textContent = pad(i + 1);
     // Nothing plays while it is not the thing on screen.
     if (video && i !== 0) video.pause();
-    showSound();
     /* A still now has a duration too, so it gets a real arc rather than
        an empty ring — five seconds, then it hands back to the film. The
        film is timed by the film itself; see `ended` below. */
@@ -444,37 +439,9 @@
     });
   }
 
-  /* ---- Sound: offered only while the film is on screen ----
-     The film always STARTS muted, because no browser plays sound before
-     the visitor asks for it. The button is the asking. It shows only
-     while the film is the slide on screen and actually playing: on the
-     photograph there is nothing to hear, and before the film is up the
-     control would do nothing. */
-  function showSound() {
-    var on = !!video && at === 0 && video.classList.contains('is-playing');
-    sounds.forEach(function (b) { b.hidden = !on; });
-  }
-  function setSound(on) {
-    if (!video) return;
-    video.muted = !on;
-    sounds.forEach(function (b) { b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-    /* Pressing it means "I am watching". The pointer is over the hero, so
-       the hover hold has already paused the film and the arc. Turning the
-       sound on releases both, or the visitor would get sound for a film
-       that is standing still. */
-    if (on && at === 0) {
-      if (counter) counter.style.setProperty('--run-state', 'running');
-      video.play().catch(function () {});
-    }
-  }
-  sounds.forEach(function (b) {
-    b.addEventListener('click', function () { setSound(video.muted); });
-  });
-
   /* ---- reduced motion: the photograph IS the hero ---- */
   function standDown() {
-    if (video) { video.pause(); video.muted = true; video.removeAttribute('src'); video.load(); }
-    sounds.forEach(function (b) { b.remove(); });
+    if (video) { video.pause(); video.removeAttribute('src'); video.load(); }
     go(1);
     if (counter) counter.remove();   // one slide reachable, so no instrument
   }
@@ -484,7 +451,7 @@
 
   if (!video) return;
 
-  function reveal() { video.classList.add('is-playing'); showSound(); }
+  function reveal() { video.classList.add('is-playing'); }
 
   /* THE FILM DRIVES THE ARC ONLY WHILE THE FILM IS WHAT THE ARC IS TIMING.
 
@@ -532,11 +499,7 @@
      holding the arc holds the slide. This is the same protection the
      earlier reel carried, and it is what separates a sequence from a
      carousel that talks over you. */
-  /* A visitor who turned the sound on is watching by choice, so hovering
-     or tabbing over the hero no longer holds the film. Only a hidden tab
-     (`always`) still stops it. */
-  function hold(on, always) {
-    if (on && !always && video && !video.muted) return;
+  function hold(on) {
     if (counter) counter.style.setProperty('--run-state', on ? 'paused' : 'running');
     if (!video) return;
     if (on) video.pause();
@@ -567,7 +530,7 @@
   });
 
   document.addEventListener('visibilitychange', function () {
-    hold(document.hidden, true);
+    hold(document.hidden);
   });
 
   video.load();
