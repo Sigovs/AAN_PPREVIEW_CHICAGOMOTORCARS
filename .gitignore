@@ -9,3 +9,8 @@ do not GIT HUB IT/
 .playwright-mcp/
 node_modules/
 *.log
+
+# Сырые мастера и входящие загрузки — в репозиторий не едут
+# (ProRes 4K весит 2,36 ГБ, выше лимита GitHub; веб-версии лежат в assets/video/)
+NEW VIDEO SLIDER/
+_incoming/

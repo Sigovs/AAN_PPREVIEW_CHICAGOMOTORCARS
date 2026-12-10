@@ -1,0 +1,46 @@
+loc-woodridge — provenance sidecar
+==================================
+
+FILES
+  assets/video/loc-woodridge.mp4                 1280 x 720  24fps  8.0s  1.8 MB
+                                                 re-encoded: H.264 High, ~1.8 Mbps,
+                                                 no audio, faststart
+  assets/img/locations/loc-woodridge-1200.jpg    1200 x 675  poster, frame 0 of the film
+
+  Masters as supplied, in assets/img/locations/ (not served):
+    Woodridge, IL — opening soon_vid.mp4   (supplied as "Woodridge.mp4")
+    Woodridge, IL — opening soon.png       (supplied as "Twilight Interchange
+                                            and City Lights.png", 1672 x 941)
+
+SUPPLIED BY
+  Alex, 2026-12-10, from a Dropbox folder, as the film for the new fifth
+  location: Woodridge, IL, opening soon. The live chicagomotorcars.com
+  already shows Woodridge in the fifth slot with this same Woodridge.mp4
+  (checked 2026-12-10). It replaces Newport Beach, which the live site no
+  longer lists as the fifth floor.
+
+WHAT IT SHOWS
+  A dusk aerial over a suburban interchange: warehouses, a retail
+  centre with lit parking, housing, a golf course, a water tower. It does
+  NOT show a CMC showroom, a CMC car or a person. Woodridge has no
+  published address yet, so no building is being claimed.
+
+CONFIRMED 2026-12-10: Alex reviewed the Woodridge swap as built — filed
+  as loc-woodridge (no gen- prefix), no "Rendering" plate — and said it is
+  correct. The note below is kept as the reasoning that was checked.
+
+ORIGIN — AS RECORDED BEFORE CONFIRMATION
+  Same format as the four location aerials of 2026-08-17 (1672 x 941
+  still master + 1280 x 720 24fps clip, dusk), and filed the same way,
+  without the gen- prefix, as one of that family.
+
+  BUT: the still arrived under an auto-generated title ("Twilight
+  Interchange and City Lights") and the clip is 8.0s, both of which are
+  signatures of an image/video generator. Whether these aerials are
+  photographed or generated is UNCONFIRMED — for this one and, by the
+  same format, for the four before it.
+
+  If it turns out to be generated: rename to gen-loc-woodridge.*, and it
+  stays acceptable only as an aerial of the area (GI3 is not engaged —
+  no CMC car, showroom or person), never as a picture of the showroom.
+  Resolve with CMC before the client sees it as documentary footage.

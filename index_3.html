@@ -218,7 +218,7 @@
                 <!-- SIMULATED — see the Locations register. It points at
                      Contact Us because that is where a question about a
                      showroom that has not opened has to go. -->
-                <li><a href="index_3.html">Newport Beach, CA <span class="navmenu__soon">Soon</span></a></li>
+                <li><a href="index_3.html">Woodridge, IL <span class="navmenu__soon">Soon</span></a></li>
                 <li><a href="index_3.html">Contact Us</a></li>
               </ul>
             </div>
@@ -384,7 +384,7 @@
         <a href="srp.html">Naperville, IL</a>
         <a href="srp.html">Rock Hill, SC</a>
         <a href="srp.html">Tonganoxie, KS</a>
-        <a href="index_3.html">Newport Beach, CA <span class="navmenu__soon">Soon</span></a>
+        <a href="index_3.html">Woodridge, IL <span class="navmenu__soon">Soon</span></a>
         <a href="index_3.html">Contact Us</a>
       </section>
 
@@ -441,7 +441,7 @@
         <li>Naperville, IL <span>630 221 1800</span></li>
         <li>Rock Hill, SC <span>803 891 7788</span></li>
         <li>Kansas City <span>913 845 9633</span></li>
-        <li>Newport Beach, CA <span>Opening soon</span></li>
+        <li>Woodridge, IL <span>Opening soon</span></li>
       </ul>
     </div>
   </div>
@@ -488,7 +488,19 @@
                preload="metadata"
                width="1920" height="1080"
                aria-hidden="true" tabindex="-1">
-          <source src="assets/video/hero-video.mp4" type="video/mp4">
+          <!-- Aston Martin Valhalla, CMC's own footage (supplied 2026-12-10,
+               4K ProRes master in NEW VIDEO SLIDER/, not served).
+               PORTRAIT GETS ITS OWN CUT, not the landscape re-pointed:
+               -m files are 1080x1920, reframed shot by shot so the crop
+               follows the car. The media test is the same aspect-ratio
+               condition the hero's CSS already uses for portrait.
+               AV1 first (half the weight at higher measured quality),
+               H.264 behind it for Safari without AV1 hardware.
+               Sizes: 14.0 / 23.2 MB landscape, 7.8 / 15.2 MB portrait. -->
+          <source media="(max-aspect-ratio: 1/1)" src="assets/video/hero-valhalla-m.av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
+          <source media="(max-aspect-ratio: 1/1)" src="assets/video/hero-valhalla-m.mp4" type="video/mp4">
+          <source src="assets/video/hero-valhalla.av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
+          <source src="assets/video/hero-valhalla.mp4" type="video/mp4">
         </video>
       </div>
 
@@ -983,8 +995,8 @@
           <span class="ttl-line">Some cars only make</span><span class="ttl-line">sense in person.</span>
         </h2>
         <p class="lede brk__lede">Four showrooms &mdash; West Chicago and Naperville
-          in Illinois, Rock Hill in South Carolina, Tonganoxie in Kansas. Newport
-          Beach, California, opening soon.</p>
+          in Illinois, Rock Hill in South Carolina, Tonganoxie in Kansas. Woodridge,
+          Illinois, opening soon.</p>
         <div class="brk__cta">
           <a class="btn btn--fill" href="index_3.html">
             Plan a visit
@@ -1969,15 +1981,15 @@
           </li>
           <li class="loc">
             <span class="loc__media">
-              <img src="assets/img/locations/gen-loc-newport-beach-1200.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
+              <img src="assets/img/locations/loc-woodridge-1200.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
               <video class="loc__video" muted loop playsinline preload="none" width="1280" height="720">
-                <source data-src="assets/video/gen-loc-newport-beach.mp4" type="video/mp4">
+                <source data-src="assets/video/loc-woodridge.mp4" type="video/mp4">
               </video>
             </span>
             <span class="loc__info">
-              <span class="loc__city"><svg class="loc__pin" width="12" height="15" viewBox="0 0 12 15" aria-hidden="true"><path d="M6 .75c2.9 0 5.25 2.35 5.25 5.25 0 3.6-4.35 7.7-5.02 8.31a.34.34 0 0 1-.46 0C5.1 13.7.75 9.6.75 6 .75 3.1 3.1.75 6 .75Z" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="6" cy="6" r="1.85" fill="currentColor"/></svg><span>Newport Beach</span></span>
-              <span class="loc__addr">California — opening soon</span>
-              <span class="loc__acts"><a class="loc__tel" href="tel:+16302211800">630-221-1800</a><a class="loc__map" href="https://www.google.com/maps/search/?api=1&amp;query=Newport+Beach%2C+CA" rel="noopener">See on map</a><span class="loc__social"><a class="loc__soc" href="https://www.instagram.com/chicagomotorcars/" target="_blank" rel="noopener" aria-label="Newport Beach on Instagram" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.6" y="2.6" width="14.8" height="14.8" rx="4.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="14.6" cy="5.4" r="1" fill="currentColor"/></svg></a><a class="loc__soc" href="https://www.facebook.com/chicagomotorcars" target="_blank" rel="noopener" aria-label="Newport Beach on Facebook" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.6 6.7h1.9V3.9c-.33-.05-1.46-.15-2.77-.15-2.74 0-4.62 1.72-4.62 4.89v2.24H5.2v3.1h2.9v7.77h3.47v-7.77h2.78l.44-3.1h-3.22V8.95c0-.9.24-1.51 1.53-1.51Z" fill="currentColor" transform="translate(0 -1.4)"/></svg></a><a class="loc__soc" href="https://www.youtube.com/user/ChicagoMotorCars" target="_blank" rel="noopener" aria-label="Newport Beach on YouTube" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.6" y="4.4" width="16.8" height="11.2" rx="3.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.4 7.6 13 10l-4.6 2.4V7.6Z" fill="currentColor"/></svg></a><a class="loc__soc" href="https://twitter.com/chgomotorcars" target="_blank" rel="noopener" aria-label="Newport Beach on X" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.2 3.1h3.9l3.5 4.9 4.2-4.9h1.9l-5.2 6 5.6 7.8h-3.9l-3.7-5.2-4.4 5.2H3.2l5.5-6.4L3.2 3.1Z" fill="currentColor"/></svg></a></span></span>
+              <span class="loc__city"><svg class="loc__pin" width="12" height="15" viewBox="0 0 12 15" aria-hidden="true"><path d="M6 .75c2.9 0 5.25 2.35 5.25 5.25 0 3.6-4.35 7.7-5.02 8.31a.34.34 0 0 1-.46 0C5.1 13.7.75 9.6.75 6 .75 3.1 3.1.75 6 .75Z" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="6" cy="6" r="1.85" fill="currentColor"/></svg><span>Woodridge</span></span>
+              <span class="loc__addr">Illinois — opening soon</span>
+              <span class="loc__acts"><a class="loc__tel" href="tel:+16302211800">630-221-1800</a><a class="loc__map" href="https://www.google.com/maps/search/?api=1&amp;query=Woodridge%2C+IL" rel="noopener">See on map</a><span class="loc__social"><a class="loc__soc" href="https://www.instagram.com/chicagomotorcars/" target="_blank" rel="noopener" aria-label="Woodridge on Instagram" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.6" y="2.6" width="14.8" height="14.8" rx="4.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="14.6" cy="5.4" r="1" fill="currentColor"/></svg></a><a class="loc__soc" href="https://www.facebook.com/chicagomotorcars" target="_blank" rel="noopener" aria-label="Woodridge on Facebook" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.6 6.7h1.9V3.9c-.33-.05-1.46-.15-2.77-.15-2.74 0-4.62 1.72-4.62 4.89v2.24H5.2v3.1h2.9v7.77h3.47v-7.77h2.78l.44-3.1h-3.22V8.95c0-.9.24-1.51 1.53-1.51Z" fill="currentColor" transform="translate(0 -1.4)"/></svg></a><a class="loc__soc" href="https://www.youtube.com/user/ChicagoMotorCars" target="_blank" rel="noopener" aria-label="Woodridge on YouTube" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.6" y="4.4" width="16.8" height="11.2" rx="3.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.4 7.6 13 10l-4.6 2.4V7.6Z" fill="currentColor"/></svg></a><a class="loc__soc" href="https://twitter.com/chgomotorcars" target="_blank" rel="noopener" aria-label="Woodridge on X" data-shared="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.2 3.1h3.9l3.5 4.9 4.2-4.9h1.9l-5.2 6 5.6 7.8h-3.9l-3.7-5.2-4.4 5.2H3.2l5.5-6.4L3.2 3.1Z" fill="currentColor"/></svg></a></span></span>
             </span>
           </li>
       </ul>
