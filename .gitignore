@@ -14,3 +14,4 @@ node_modules/
 # (ProRes 4K весит 2,36 ГБ, выше лимита GitHub; веб-версии лежат в assets/video/)
 NEW VIDEO SLIDER/
 _incoming/
+_handoff/
